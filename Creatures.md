@@ -5,7 +5,7 @@ Every person, creature and other players that you are able to communicate with a
 This ID will be unique and will be used for search engines in the game or player search.
 
 ### - Stats
-To know more about the stats system, go to the stat page.
+To know more about the stats system, go to the [stat page](https://github.com/kennyqiyenkan/Project-Uragon/wiki/Creature-Stats).
 
 ### - Name
 Every person needs a name.
