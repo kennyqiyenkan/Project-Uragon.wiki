@@ -1,4 +1,3 @@
-# Creatures
 Every person, creature and other players that you are able to communicate with are a subset of a creature. Therefore, every creature will also have some basic info. __Please note that since we are still in very early development, the following info can change at any time.__
 
 ### - ID
