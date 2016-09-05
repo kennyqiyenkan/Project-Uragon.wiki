@@ -1,4 +1,3 @@
-# Creature Stats
 Each creature comes with a set of characteristics that make them stronger, smarter, accurate, and so on. Each of these characteristics will be imbued into a stat. These stats will then be used to calculate the success or fail of certain events, or used as a base in the flow of battle.
   
   
